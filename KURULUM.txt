@@ -1,0 +1,24 @@
+OGRENCI VE VELI BILGI YONETIM SISTEMI - HTTPS YAYIN PAKETI
+==========================================================
+
+ICERIK:
+- index.html            : Ana uygulama dosyasi (ogrenci_veli_sistemi (12).html)
+- manifest.webmanifest  : Mobil / PWA kurulum ayarlari (Ana ekrana ekle)
+- service-worker.js     : Cevrimdisi destek ve hizli acilis (sadece HTTPS/localhost)
+- icon.svg              : Uygulama ikonu
+- .htaccess             : Apache sunuculari icin HTTPS yonlendirme ve guvenlik basliklari
+- _headers              : Netlify / Cloudflare Pages guvenlik ve onbellek basliklari
+
+KURULUM ADIMLARI:
+1. Paylasimli Hosting (cPanel / Plesk / Apache):
+   - Zip icindeki tum dosyalari sunucunuzdaki public_html (veya ilgili alt klasor) icine yukleyin.
+   - SSL (HTTPS) sertifikanizin aktif oldugundan emin olun.
+   - .htaccess dosyasi HTTP isteklerini otomatik HTTPS'e yonlendirir.
+
+2. Netlify / Cloudflare Pages / Vercel:
+   - Klasoru veya zip icerigini dogrudan panelden surukleyip birakin.
+   - _headers dosyasi Netlify ve Cloudflare Pages tarafindan otomatik okunur.
+
+NOTLAR:
+- Veriler kullanicinin kendi tarayicisinda (localStorage) saklanir.
+- Duzenli olarak uygulama icindeki "Disa Aktar / Yedek" menusunden JSON yedek almaniz onerilir.
